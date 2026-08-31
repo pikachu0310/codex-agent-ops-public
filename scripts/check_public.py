@@ -162,9 +162,18 @@ def public_skill_names(errors: list[str]) -> list[str]:
 
 
 def check_required(errors: list[str]) -> None:
+    tracked_result = run_git("ls-files", "-z", check=False)
+    tracked = (
+        set(tracked_result.stdout.decode("utf-8").split("\0"))
+        if tracked_result.returncode == 0
+        else set()
+    )
     for relative in REQUIRED_FILES:
-        if not (ROOT / relative).is_file():
+        path = ROOT / relative
+        if not path.is_file():
             errors.append(f"missing required file: {relative}")
+        elif tracked_result.returncode == 0 and relative not in tracked:
+            errors.append(f"required file is not tracked: {relative}")
 
 
 def check_tracked_paths(files: list[Path], errors: list[str]) -> None:
@@ -348,13 +357,15 @@ def check_manifests(errors: list[str]) -> None:
         if not isinstance(installed, list) or not installed:
             errors.append("plugins.snapshot.json must contain installed plugin inventory")
 
-    config = (ROOT / ".codex/config.example.toml").read_text(encoding="utf-8")
-    if 'approval_policy = "never"' in config:
-        errors.append("public config must not disable approval prompts")
-    if 'sandbox_mode = "danger-full-access"' in config:
-        errors.append("public config must not use danger-full-access")
-    if re.search(r"(?m)^\s*model\s*=", config):
-        errors.append("public config must not pin a volatile model name")
+    config_path = ROOT / ".codex/config.example.toml"
+    if config_path.is_file():
+        config = config_path.read_text(encoding="utf-8")
+        if 'approval_policy = "never"' in config:
+            errors.append("public config must not disable approval prompts")
+        if 'sandbox_mode = "danger-full-access"' in config:
+            errors.append("public config must not use danger-full-access")
+        if re.search(r"(?m)^\s*model\s*=", config):
+            errors.append("public config must not pin a volatile model name")
 
 
 def check_git_authors(errors: list[str]) -> None:

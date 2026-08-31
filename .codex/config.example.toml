@@ -1,0 +1,8 @@
+# Safe reference values. Merge the settings you need into your own config.toml.
+# Do not replace an existing config wholesale.
+
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+# Model names and availability change over time. Select a model in Codex App
+# instead of copying an old model identifier from an article or screenshot.

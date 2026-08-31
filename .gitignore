@@ -11,7 +11,7 @@ context/PROJECTS.md
 context/CANDIDATES.md
 
 # Never commit local Codex state or credentials.
-.codex/
+.codex/*
 !.codex/config.example.toml
 *.env
 .env.*
