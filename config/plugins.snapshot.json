@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "capturedAt": "2026-08-31",
+  "requiredForCore": [
+    "codex-intent@codex-agent-ops-public",
+    "codex-app-tools@openai-bundled"
+  ],
+  "installedInReferenceEnvironment": [
+    {
+      "id": "codex-intent@codex-agent-ops",
+      "provider": "local-private-marketplace",
+      "publicEquivalent": "codex-intent@codex-agent-ops-public",
+      "publicTreatment": "vendored",
+      "observedVersion": "0.3.0",
+      "visibleSkills": ["codex-intent:codex-intent"]
+    },
+    {
+      "id": "browser@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "install-from-codex-app",
+      "visibleSkills": ["browser:control-in-app-browser"]
+    },
+    {
+      "id": "chrome@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "install-from-codex-app",
+      "visibleSkills": ["chrome:control-chrome"]
+    },
+    {
+      "id": "codex-app-tools@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "requiredForCore": true,
+      "visibleSkills": []
+    },
+    {
+      "id": "computer-use@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "install-from-codex-app",
+      "visibleSkills": ["computer-use:computer-use"]
+    },
+    {
+      "id": "sites@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "install-from-codex-app",
+      "observedVersion": "0.1.43",
+      "visibleSkills": ["sites:sites-building", "sites:sites-hosting"]
+    },
+    {
+      "id": "visualize@openai-bundled",
+      "provider": "OpenAI",
+      "publicTreatment": "install-from-codex-app",
+      "observedVersion": "1.0.22",
+      "visibleSkills": ["visualize:visualize"]
+    },
+    {
+      "id": "google-drive@openai-curated-remote",
+      "provider": "OpenAI curated remote",
+      "publicTreatment": "connect-in-codex-app",
+      "observedVersion": "0.1.16",
+      "visibleSkills": [
+        "google-drive:google-docs",
+        "google-drive:google-drive",
+        "google-drive:google-drive-comments",
+        "google-drive:google-sheets",
+        "google-drive:google-slides"
+      ]
+    },
+    {
+      "id": "plugin-management@openai-curated-remote",
+      "provider": "OpenAI curated remote",
+      "publicTreatment": "install-from-codex-app",
+      "observedVersion": "0.1.0",
+      "visibleSkills": ["plugin-management:plugin-management"]
+    },
+    {
+      "id": "documents@openai-primary-runtime",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "observedVersion": "26.826.12353",
+      "visibleSkills": ["documents:documents"]
+    },
+    {
+      "id": "pdf@openai-primary-runtime",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "observedVersion": "26.826.12353",
+      "visibleSkills": ["pdf:pdf"]
+    },
+    {
+      "id": "presentations@openai-primary-runtime",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "observedVersion": "26.826.12353",
+      "visibleSkills": ["presentations:Presentations"]
+    },
+    {
+      "id": "spreadsheets@openai-primary-runtime",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "observedVersion": "26.826.12353",
+      "visibleSkills": ["spreadsheets:Spreadsheets", "spreadsheets:excel-live-control"]
+    },
+    {
+      "id": "template-creator@openai-primary-runtime",
+      "provider": "OpenAI",
+      "publicTreatment": "provided-by-codex-app",
+      "observedVersion": "26.826.12353",
+      "visibleSkills": ["template-creator:template-creator"]
+    }
+  ],
+  "excluded": [
+    "connector authentication and account state",
+    "MCP server configuration",
+    "private marketplace paths",
+    "project paths and device identifiers",
+    "inactive plugin cache folders"
+  ],
+  "note": "A cache directory is not evidence that a plugin was active. This list follows the capabilities exposed to the reference task."
+}

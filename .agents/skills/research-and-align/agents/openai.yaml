@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research and Align"
+  short_description: "Research prior art and align before consequential implementation"
+  default_prompt: "Research the current state and existing solutions, then align on material choices before implementing."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "capturedAt": "2026-08-31",
+  "policy": {
+    "vendored": "The reviewed files are included locally with an integrity hash and applicable license information.",
+    "compatibility": "A newly written public Skill preserves the installed Skill's role without copying source whose redistribution terms were unclear or whose behavior depended on mutable remote instructions.",
+    "official": "Install through Codex App or its official plugin directory; cached OpenAI and connector files are not redistributed.",
+    "duplicate": "The reference environment exposed the same Skill name from two scopes. The public template includes one current copy because duplicate names do not merge."
+  },
+  "visibleSkillInventory": {
+    "entryCount": 120,
+    "distinctNameCount": 119,
+    "note": "This is the prompt-visible inventory for the reference task. It excludes inactive cache folders and includes both visible open-in-vscode entries.",
+    "groups": [
+      {
+        "scope": "codex-system",
+        "provider": "OpenAI",
+        "publicTreatment": "official",
+        "names": ["imagegen", "openai-docs", "plugin-creator", "skill-creator", "skill-installer"]
+      },
+      {
+        "scope": "user-codex-skills",
+        "provider": "mixed",
+        "publicTreatment": "vendored-or-compatibility",
+        "names": [
+          "frontend-design", "frontend-ui-engineering", "git-commit-style-gitmoji", "grilling",
+          "iterate-to-evidence", "japanese-cognitive-rhythm-writing", "japanese-tech-writing",
+          "natural-japanese", "prepare-release-candidate", "research-and-align",
+          "vercel-react-best-practices", "web-design-guidelines"
+        ]
+      },
+      {
+        "scope": "user-agent-skills",
+        "provider": "mixed",
+        "publicTreatment": "vendored",
+        "names": [
+          "open-in-vscode", "unity-skills", "unity-skills-index",
+          "unity-addressables", "unity-addressables-design", "unity-adr", "unity-animator",
+          "unity-architecture", "unity-asmdef", "unity-asset", "unity-async", "unity-batch",
+          "unity-behavior", "unity-blueprints", "unity-bookmark", "unity-camera", "unity-cinemachine",
+          "unity-cleaner", "unity-cli", "unity-component", "unity-console", "unity-debug", "unity-decal",
+          "unity-dotween", "unity-dotween-design", "unity-editor", "unity-event", "unity-gameobject",
+          "unity-graphics", "unity-history", "unity-hybridclr", "unity-importer", "unity-inspector",
+          "unity-light", "unity-manual-component", "unity-manual-gameobject", "unity-manual-material",
+          "unity-manual-scene", "unity-material", "unity-navmesh", "unity-netcode", "unity-netcode-design",
+          "unity-optimization", "unity-package", "unity-patterns", "unity-perception", "unity-performance",
+          "unity-physics", "unity-pico-design", "unity-postprocess", "unity-prefab", "unity-primetween",
+          "unity-primetween-design", "unity-probuilder", "unity-profiler", "unity-project",
+          "unity-project-scout", "unity-sample", "unity-scene", "unity-scene-contracts", "unity-script",
+          "unity-script-roles", "unity-scriptableobject", "unity-scriptdesign", "unity-shader",
+          "unity-shadergraph", "unity-shadergraph-design", "unity-smart", "unity-terrain", "unity-test",
+          "unity-testability", "unity-timeline", "unity-ui", "unity-uitoolkit", "unity-unitask-design",
+          "unity-urp", "unity-validation", "unity-volume", "unity-workflow", "unity-xr",
+          "unity-yaml-editing", "unity-yooasset", "unity-yooasset-design"
+        ]
+      },
+      {
+        "scope": "repository-agent-skills",
+        "provider": "codex-agent-ops-private",
+        "publicTreatment": "duplicate",
+        "names": ["open-in-vscode"]
+      },
+      {
+        "scope": "codex-intent-plugin",
+        "provider": "codex-agent-ops",
+        "publicTreatment": "vendored",
+        "names": ["codex-intent:codex-intent"]
+      },
+      {
+        "scope": "openai-bundled-plugins",
+        "provider": "OpenAI",
+        "publicTreatment": "official",
+        "names": [
+          "browser:control-in-app-browser", "chrome:control-chrome", "computer-use:computer-use",
+          "sites:sites-building", "sites:sites-hosting", "visualize:visualize"
+        ]
+      },
+      {
+        "scope": "google-drive-plugin",
+        "provider": "OpenAI curated remote",
+        "publicTreatment": "official",
+        "names": [
+          "google-drive:google-docs", "google-drive:google-drive", "google-drive:google-drive-comments",
+          "google-drive:google-sheets", "google-drive:google-slides"
+        ]
+      },
+      {
+        "scope": "plugin-management",
+        "provider": "OpenAI curated remote",
+        "publicTreatment": "official",
+        "names": ["plugin-management:plugin-management"]
+      },
+      {
+        "scope": "openai-primary-runtime",
+        "provider": "OpenAI",
+        "publicTreatment": "official",
+        "names": [
+          "documents:documents", "pdf:pdf", "presentations:Presentations", "spreadsheets:Spreadsheets",
+          "spreadsheets:excel-live-control", "template-creator:template-creator"
+        ]
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "codex-intent",
+      "kind": "user-commissioned-plugin-skill",
+      "distribution": "vendored",
+      "path": "plugins/codex-intent",
+      "license": "MIT",
+      "version": "0.3.0",
+      "treeSha256": "1e120c771f21b0d97e0c58306e188d97f84aaa15ed60bd0be50ef1f5ce7372aa"
+    },
+    {
+      "name": "open-in-vscode",
+      "kind": "user-commissioned-original",
+      "distribution": "vendored",
+      "path": ".agents/skills/open-in-vscode",
+      "license": "MIT",
+      "treeSha256": "32f1d56cbab1721c54149d755f8b3ae40ca7e6156bb07e3bd08258d99f1040eb",
+      "note": "The public copy is the current explicit-invocation version. The older repository-scoped duplicate is intentionally not reproduced."
+    },
+    {
+      "name": "grill-me",
+      "kind": "third-party-compatibility-wrapper",
+      "distribution": "vendored",
+      "path": ".agents/skills/grill-me",
+      "source": "https://github.com/mattpocock/skills/tree/6654f6b60cd9d5be8b54c6fafe44346dabeb3b76/skills/productivity/grill-me",
+      "revision": "6654f6b60cd9d5be8b54c6fafe44346dabeb3b76",
+      "license": "MIT",
+      "treeSha256": "2fe446aed2258014ee7e806efd787a107ee89109d1bfd470068b6603e3ddfdff",
+      "visibleInReferenceEnvironment": false,
+      "note": "Kept because it was the explicit entry point used during the article design. Claude-only frontmatter was removed for Codex compatibility."
+    },
+    {
+      "name": "grilling",
+      "kind": "third-party-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/grilling",
+      "source": "https://github.com/mattpocock/skills/tree/6654f6b60cd9d5be8b54c6fafe44346dabeb3b76/skills/productivity/grilling",
+      "revision": "6654f6b60cd9d5be8b54c6fafe44346dabeb3b76",
+      "license": "MIT",
+      "treeSha256": "2da88a9524d21a8f27924a80bb2881a905f3edda01b6477e0481830b9560a7b2"
+    },
+    {
+      "name": "frontend-design",
+      "kind": "third-party-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/frontend-design",
+      "source": "https://github.com/anthropics/skills/tree/3b3fad96af16a10759d930941b4520ba0c40edae/skills/frontend-design",
+      "revision": "3b3fad96af16a10759d930941b4520ba0c40edae",
+      "license": "Apache-2.0",
+      "treeSha256": "e6cfd86e419a2b8239e94ba025b0fba0c7d199c4560c678d2b72d3098153cb18"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "kind": "third-party-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/frontend-ui-engineering",
+      "source": "https://github.com/addyosmani/agent-skills/tree/91d4d07522de9577caf5d213e5bf1acc38fa3df2/skills/frontend-ui-engineering",
+      "revision": "91d4d07522de9577caf5d213e5bf1acc38fa3df2",
+      "license": "MIT",
+      "treeSha256": "16fa0693889d8f40abd9b7c5a212ed5c6a46bc184bea2ceba1f08f2cd241931c",
+      "supportingFiles": [
+        {"path": ".agents/references/accessibility-checklist.md", "sha256": "61c759d94d52296231f5f310b92b401f56c44e4430dc3cc95ebac5d7b1d5ffac"}
+      ]
+    },
+    {
+      "name": "git-commit-style-gitmoji",
+      "kind": "public-compatibility-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/git-commit-style-gitmoji",
+      "installedSource": "https://github.com/leftonbo/leftonbo.com/tree/56a242f6a6cf5da39fb856a897c72c32bb1dfd6b/.agents/skills/git-commit-style-gitmoji",
+      "installedSourceLicense": "not-found",
+      "replacementReference": "https://github.com/carloscuesta/gitmoji/tree/ab9f75032c7a97a18f8929e03c4fb1d405bef1ec",
+      "replacementReferenceRevision": "ab9f75032c7a97a18f8929e03c4fb1d405bef1ec",
+      "license": "MIT",
+      "treeSha256": "af93e5c1eccb81fbd44d91328838555e8ad27edb940cedcfcaa927538b3e4bd9",
+      "note": "The installed third-party prose is not redistributed. This repository contains a newly written compatible workflow and Gitmoji's MIT-licensed data."
+    },
+    {
+      "name": "iterate-to-evidence",
+      "kind": "user-commissioned-original",
+      "distribution": "vendored",
+      "path": ".agents/skills/iterate-to-evidence",
+      "license": "MIT",
+      "createdAt": "2026-08-02",
+      "treeSha256": "99a7f966b4c62fd6370b14b19a7bd24b58c6b57d1af8693b54fb86aa02017711",
+      "note": "Generated by Codex for the operator after analysis of recurring improvement requests; not represented as handwritten authorship."
+    },
+    {
+      "name": "japanese-cognitive-rhythm-writing",
+      "kind": "third-party-modified-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/japanese-cognitive-rhythm-writing",
+      "source": "https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432",
+      "sourceRevision": "a3b1e26beced71d582e13314fb6f5b179b023c76",
+      "license": "Unlicense",
+      "treeSha256": "20d2e54417f8f3b21f197bae10f85cfe352218a2c3b8ed0570d8069d323a7ce9",
+      "note": "The reference environment used a locally expanded version."
+    },
+    {
+      "name": "japanese-tech-writing",
+      "kind": "third-party-modified-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/japanese-tech-writing",
+      "source": "https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d",
+      "sourceRevision": "c7189cdc9c2520be50418209834145bdf3a46e97",
+      "license": "Unlicense",
+      "treeSha256": "a09c7727bb1dce8f9646b86bb54e402d6906f3225d6d2c2dfbf51a9a573b3c77",
+      "note": "The reference environment used a locally expanded version."
+    },
+    {
+      "name": "natural-japanese",
+      "kind": "third-party-modified-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/natural-japanese",
+      "source": "https://github.com/coji/natural-japanese/tree/v1.3.0/skills/natural-japanese",
+      "sourceTag": "v1.3.0",
+      "sourceTagObject": "1355786ab59027e04e5247dc12e3be897f35e0fa",
+      "sourceCommit": "b54954f8deb4f110f0959f4e4fac295708900120",
+      "license": "MIT",
+      "treeSha256": "5b378f1590be7eb337505f4e365485a82197cac7548cf11fe5a8c5b9e2b19812",
+      "modifiedFiles": ["SKILL.md", "references/readability-antipatterns.md", "scripts/lint.py"],
+      "note": "The local version adds a separately reported reading-load review lane. Python cache files are excluded."
+    },
+    {
+      "name": "prepare-release-candidate",
+      "kind": "user-commissioned-original",
+      "distribution": "vendored",
+      "path": ".agents/skills/prepare-release-candidate",
+      "license": "MIT",
+      "createdAt": "2026-08-02",
+      "treeSha256": "69bbae6239ddeba0284a8dacf0059fe21052b4a82b3395d72db3452e0b6478ef",
+      "note": "Generated by Codex for the operator after analysis of recurring release-readiness requests; not represented as handwritten authorship."
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "kind": "third-party-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/react-best-practices",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/063bee94c3f4df8453406c830b0a7df0f2860278/skills/react-best-practices",
+      "revision": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "license": "MIT (declared in SKILL.md)",
+      "treeSha256": "1875633b9c15b688a50739bc6f3fde72667fd565f50f7280d3e8dcc8da742bd6",
+      "note": "Three compiled-guide links were corrected to point at the bundled rules directory."
+    },
+    {
+      "name": "research-and-align",
+      "kind": "user-commissioned-adaptation",
+      "distribution": "vendored",
+      "path": ".agents/skills/research-and-align",
+      "license": "MIT",
+      "createdAt": "2026-08-27",
+      "treeSha256": "c2dfe472b1b5d477dae4e187e1d1493156489f88d5a8edcd0e6b291d331a0a43",
+      "designSources": [
+        "https://developers.openai.com/codex/", "https://github.com/affaan-m/ecc",
+        "https://github.com/dongshuyan/compass-skills", "https://github.com/obra/superpowers"
+      ],
+      "note": "Codex integrated selected ideas for this operator instead of installing the source workflows wholesale."
+    },
+    {
+      "name": "unity-skills",
+      "kind": "third-party-skill-suite",
+      "distribution": "vendored",
+      "path": ".agents/skills/unity-skills",
+      "source": "https://github.com/Besty0728/Unity-Skills/tree/v2.7.0/SkillsForUnity/unity-skills~",
+      "sourceTag": "v2.7.0",
+      "sourceTagObject": "1fc19b6ba0636bd21e13c1296320a446bf485966",
+      "sourceCommit": "c145265f5a2f3a876e171e3940d5072e55d9c604",
+      "license": "MIT",
+      "treeSha256": "904cf22e47928670285f759d28aa9764ea49ac41c24d278425fe2fe060d14f14",
+      "note": "The suite remains intact. Generated agent_config.json, install timestamps, identifiers, and Python cache files are excluded. One machine-specific absolute Markdown link and one accidental link-like notation were made repository-relative/plain text. The unsupported compatibility frontmatter key was moved into the body without changing its requirement.",
+      "nestedSkillNames": [
+        "unity-skills-index", "unity-addressables", "unity-addressables-design", "unity-adr",
+        "unity-animator", "unity-architecture", "unity-asmdef", "unity-asset", "unity-async",
+        "unity-batch", "unity-behavior", "unity-blueprints", "unity-bookmark", "unity-camera",
+        "unity-cinemachine", "unity-cleaner", "unity-cli", "unity-component", "unity-console",
+        "unity-debug", "unity-decal", "unity-dotween", "unity-dotween-design", "unity-editor",
+        "unity-event", "unity-gameobject", "unity-graphics", "unity-history", "unity-hybridclr",
+        "unity-importer", "unity-inspector", "unity-light", "unity-manual-component",
+        "unity-manual-gameobject", "unity-manual-material", "unity-manual-scene", "unity-material",
+        "unity-navmesh", "unity-netcode", "unity-netcode-design", "unity-optimization", "unity-package",
+        "unity-patterns", "unity-perception", "unity-performance", "unity-physics", "unity-pico-design",
+        "unity-postprocess", "unity-prefab", "unity-primetween", "unity-primetween-design",
+        "unity-probuilder", "unity-profiler", "unity-project", "unity-project-scout", "unity-sample",
+        "unity-scene", "unity-scene-contracts", "unity-script", "unity-script-roles",
+        "unity-scriptableobject", "unity-scriptdesign", "unity-shader", "unity-shadergraph",
+        "unity-shadergraph-design", "unity-smart", "unity-terrain", "unity-test", "unity-testability",
+        "unity-timeline", "unity-ui", "unity-uitoolkit", "unity-unitask-design", "unity-urp",
+        "unity-validation", "unity-volume", "unity-workflow", "unity-xr", "unity-yaml-editing",
+        "unity-yooasset", "unity-yooasset-design"
+      ]
+    },
+    {
+      "name": "web-design-guidelines",
+      "kind": "public-compatibility-skill",
+      "distribution": "vendored",
+      "path": ".agents/skills/web-design-guidelines",
+      "installedSource": "https://github.com/vercel-labs/agent-skills/tree/063bee94c3f4df8453406c830b0a7df0f2860278/skills/web-design-guidelines",
+      "installedSourceLicense": "not-declared",
+      "replacementReference": "https://github.com/vercel-labs/web-interface-guidelines/tree/e3d624baaf29dc1fc645aff3e38f03e564d2d6b1",
+      "replacementReferenceRevision": "e3d624baaf29dc1fc645aff3e38f03e564d2d6b1",
+      "license": "MIT",
+      "treeSha256": "e07bbdeabcdc1123e130319bfcff60a2e458d093173b054b905797b9fd9bf408",
+      "note": "The mutable-fetch wrapper is not copied. The public compatibility Skill reads a local pinned MIT guideline snapshot."
+    }
+  ]
+}

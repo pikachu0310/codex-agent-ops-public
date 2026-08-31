@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+.tmp/
+context/ME.md
+context/PROJECTS.md
+context/CANDIDATES.md
+
+# Never commit local Codex state or credentials.
+.codex/
+!.codex/config.example.toml
+*.env
+.env.*
+!.env.example
+
+# Only reviewed article assets belong in Git.
+article/assets/private/
+article/assets/raw/

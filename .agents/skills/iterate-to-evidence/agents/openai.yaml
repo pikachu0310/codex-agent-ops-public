@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-Guided Iteration"
+  short_description: "Iterate on real product evidence until quality criteria are met"
+  default_prompt: "Use $iterate-to-evidence to inspect the actual product, implement the highest-impact improvement, and repeat verification until acceptance criteria are met."
