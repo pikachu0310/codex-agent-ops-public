@@ -166,7 +166,7 @@ Unity Skillsはrootとindex、80個のmoduleを一つのsuiteとして、その�
 
 参照taskでCodexから見えていたのは、重複を含めて120 entry、119種類でした。
 残り23種類はOpenAIのsystem Skill、bundled Plugin、Google Driveなどのcurated Pluginです。
-配布cacheやconnector認証はcopyせず、Codex Appから正規に導入するものとして、全名称と観測versionを[`config/skills.lock.json`](https://github.com/pikachu0310/codex-agent-ops-public/blob/v2026.08.31/config/skills.lock.json)へ残しています。
+配布cacheやconnector認証はcopyせず、Codex Appから正規に導入するものとして、全名称と観測versionを[`config/skills.lock.json`](https://github.com/pikachu0310/codex-agent-ops-public/blob/v2026.08.31-r1/config/skills.lock.json)へ残しています。
 
 外部repoから入れたGitmoji Skillにはlicense表明を確認できませんでした。
 元fileは公開せず、MITのGitmoji dataを使う互換版を書き直しています。
@@ -245,7 +245,7 @@ private正本とpublic snapshotを自動同期しません。
 
 このrepoは2026年8月31日時点のsnapshotで、継続保守を約束するdistributionではありません。
 Issueは受け付けますが、回答や更新を保証しません。
-記事からは、同じ内容を指す固定tag[`v2026.08.31`](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31)へリンクします。
+記事からは、同じ内容を指す固定tag[`v2026.08.31-r1`](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31-r1)へリンクします。
 
 ## Windows 11とWSL2で再現する
 
@@ -291,7 +291,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/install-plugin.p
 スクリプトは設定ファイルを直接書き換えず、公式のPlugin CLIを呼びます。
 導入後は新しいCodexタスクを開始し、`$codex-intent`で受付を初期化します。
 
-詳しい導入、macOSとnative Linuxの差、troubleshooting、検証項目は固定tagの[`README.md`](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31#readme)から辿れます。
+詳しい導入、macOSとnative Linuxの差、troubleshooting、検証項目は固定tagの[`README.md`](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31-r1#readme)から辿れます。
 
 ### 再現できた、と呼ぶ範囲
 
@@ -357,7 +357,7 @@ ContextもSkillも、増やす前に減らせる形で持つくらいが、僕�
 
 ## 関連リンクと注記
 
-- [codex-agent-ops-publicの固定snapshot](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31)
+- [codex-agent-ops-publicの固定snapshot](https://github.com/pikachu0310/codex-agent-ops-public/tree/v2026.08.31-r1)
 - [AIケモノ生成・交配・育成ゲーム](https://pichu.dev/works/ai-kemono-breeding-game/)
 - [マスコットに舐められるVRChatワールド](https://pichu.dev/works/mascot-lick-world/)
 - [ISUCON11 AI Agent run 2026](https://github.com/pikachu0310/isucon11-ai-agent-2026)
